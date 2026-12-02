@@ -7,7 +7,7 @@ var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* Lenis smooth scroll on the GSAP ticker — the reference engine */
 var lenis = null;
 if(!reduced && typeof Lenis !== "undefined"){
-  lenis = new Lenis({lerp:.165, wheelMultiplier:1.25, smoothWheel:true});
+  lenis = new Lenis({lerp:.165, wheelMultiplier:1.25, smoothWheel:true, syncTouch:true, touchMultiplier:1.4});
   lenis.on("scroll", ScrollTrigger.update);
   gsap.ticker.add(function(t){ lenis.raf(t*1000); });
   gsap.ticker.lagSmoothing(0);

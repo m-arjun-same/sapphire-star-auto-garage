@@ -149,7 +149,7 @@ button{font-family:inherit}
   .details-a{font-size:9vw}
   .kern-word{font-size:23vw}
   .footer-in{padding:9vh 1rem 1.6rem}
-  .footer-big{font-size:13.5vw;line-height:.82;margin:6vh 0 5vh}
+  .footer-big{font-size:12vw;line-height:.82;margin:6vh 0 5vh}
   .footer-top{flex-direction:column;align-items:flex-start}
   .menu-foot{flex-direction:column;gap:.6rem}
   .menu-links a{font-size:11vw}

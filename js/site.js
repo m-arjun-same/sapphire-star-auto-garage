@@ -53,6 +53,7 @@ gsap.utils.toArray(".rv-card").forEach(function(card,i){
 var tag = document.getElementById("cursorTag");
 if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
   window.addEventListener("mousemove",function(e){ gsap.to(tag,{x:e.clientX,y:e.clientY,duration:.35,ease:"power2.out"}); });
+  window.addEventListener("scroll",function(){ gsap.to(tag,{opacity:0,scale:.6,duration:.25}); },{passive:true});
   document.querySelectorAll(".card").forEach(function(card){
     card.addEventListener("mouseenter",function(){ tag.textContent = card.getAttribute("data-tag") || "Book this →"; gsap.to(tag,{opacity:1,scale:1,duration:.3}); });
     card.addEventListener("mouseleave",function(){ gsap.to(tag,{opacity:0,scale:.6,duration:.3}); });
